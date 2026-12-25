@@ -1,0 +1,4 @@
+#include "Generated.xcconfig"
+
+// ML Kit nạp class Objective-C lúc chạy nên linker không được lược bỏ.
+OTHER_LDFLAGS = $(inherited) -ObjC -all_load
