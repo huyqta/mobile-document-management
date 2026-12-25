@@ -11,7 +11,7 @@ Bộ 16 công cụ cho iOS và Android, viết bằng Flutter. Mọi xử lý di
 
 ## Chạy
 
-Cần Flutter 3.50 trở lên. iOS cần Xcode 15.3+ và iOS 15+. Android cần Android 7 (API 24) trở lên.
+Cần Flutter 3.50 và JDK 21 trở lên. iOS cần Xcode 15.3+ và iOS 15+. Android cần Android 7 (API 24) trở lên.
 
 ```sh
 flutter pub get
